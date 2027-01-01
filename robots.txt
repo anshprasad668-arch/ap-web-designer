@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anshprasad668-arch.github.io/ap-web-designer/sitemap.xml

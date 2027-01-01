@@ -1,366 +1,1220 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AP Web Designer | Official Website by Ansh Prasad — Web Design, AI &amp; SEO</title>
+  <meta name="description" content="AP Web Designer is founded by Ansh Prasad, a 14-year-old Class 9 student and web developer in India. Custom responsive websites, UI/UX design, AI web apps, bilingual sites, and technical SEO.">
+  <meta name="keywords" content="AP Web Designer, Ansh Prasad, Ansh Prasad web designer, AP Web Designer Ansh Prasad, 14 year old web developer India, Class 9 web designer, web design India, SEO websites, AI web apps, UI UX design">
+  <meta name="author" content="Ansh Prasad">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#0b0c0f">
+  <link rel="canonical" href="https://anshprasad668-arch.github.io/ap-web-designer/">
+  <link rel="icon" href="favicon.png?v=6" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png?v=6">
+  <link rel="manifest" href="site.webmanifest">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- Open Graph / WhatsApp / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Web Designer">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="AP Web Designer | Web Design, AI &amp; SEO by Ansh Prasad">
+  <meta property="og:description" content="Modern responsive websites, UI/UX design, AI web apps, and technical SEO by Ansh Prasad — 14-year-old Class 9 founder from India.">
+  <meta property="og:url" content="https://anshprasad668-arch.github.io/ap-web-designer/">
+  <meta property="og:image" content="https://anshprasad668-arch.github.io/ap-web-designer/assets/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AP Web Designer founded by Ansh Prasad, Class 9 Student, India">
 
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AP Web Designer | Founded by Ansh Prasad">
+  <meta name="twitter:description" content="Custom responsive websites, UI/UX, AI web apps, and SEO by Ansh Prasad, 14-year-old Class 9 web developer in India.">
+  <meta name="twitter:image" content="https://anshprasad668-arch.github.io/ap-web-designer/assets/og-preview.jpg">
 
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
+  <!-- Preload Hero Image for Fast LCP -->
+  <link rel="preload" as="image" href="assets/prince-pharma.webp" type="image/webp">
 
+  <link rel="stylesheet" href="style.css?v=10">
 
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ap-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
 
-<meta name="author" content="Ansh Prasad">
-<meta name="robots" content="index, follow">
+  <!-- Rich Structured Data (@graph JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#website",
+        "url": "https://anshprasad668-arch.github.io/ap-web-designer/",
+        "name": "AP Web Designer",
+        "alternateName": ["AP Web Designer by Ansh Prasad", "APWebDesigner"],
+        "description": "Official website of AP Web Designer, founded by Ansh Prasad — a 14-year-old Class 9 student and web developer in India.",
+        "publisher": { "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#org" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#org",
+        "name": "AP Web Designer",
+        "url": "https://anshprasad668-arch.github.io/ap-web-designer/",
+        "logo": "https://anshprasad668-arch.github.io/ap-web-designer/ap-web-designer-logo.png",
+        "image": "https://anshprasad668-arch.github.io/ap-web-designer/assets/og-preview.jpg",
+        "email": "apwebdesigner271@gmail.com",
+        "telephone": "+917982466366",
+        "slogan": "Web Design, AI & Technology",
+        "areaServed": { "@type": "Country", "name": "India" },
+        "founder": { "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#ansh" },
+        "sameAs": [
+          "https://www.instagram.com/apwebdesigner_official/",
+          "https://github.com/anshprasad668-arch",
+          "https://in.linkedin.com/in/ansh-prasad-9a5508425"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#ansh",
+        "name": "Ansh Prasad",
+        "alternateName": ["Founder of AP Web Designer", "AP Web Designer Founder"],
+        "jobTitle": "Founder, Web Designer & Developer",
+        "description": "Ansh Prasad is a 14-year-old Class 9 student from India and the founder of AP Web Designer, building modern responsive websites, AI web tools, educational platforms, and Android apps.",
+        "image": "https://anshprasad668-arch.github.io/ap-web-designer/ansh-prasad-founder.jpg",
+        "url": "https://anshprasad668-arch.github.io/ap-web-designer/about.html",
+        "email": "apwebdesigner271@gmail.com",
+        "nationality": { "@type": "Country", "name": "India" },
+        "knowsAbout": ["Web Design", "HTML5", "CSS3", "JavaScript", "UI/UX Design", "Responsive Web Design", "Technical SEO", "Artificial Intelligence"],
+        "worksFor": { "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#org" },
+        "sameAs": [
+          "https://in.linkedin.com/in/ansh-prasad-9a5508425",
+          "https://github.com/anshprasad668-arch",
+          "https://www.instagram.com/apwebdesigner_official/"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#service",
+        "name": "AP Web Designer",
+        "url": "https://anshprasad668-arch.github.io/ap-web-designer/",
+        "image": "https://anshprasad668-arch.github.io/ap-web-designer/assets/og-preview.jpg",
+        "telephone": "+917982466366",
+        "email": "apwebdesigner271@gmail.com",
+        "areaServed": "India",
+        "priceRange": "₹",
+        "founder": { "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#ansh" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Web Design & Development Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "UI/UX Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Website Development" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business & Portfolio Websites" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online Stores & Product Catalogs" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI-Powered Websites & Tools" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Redesign & Technical SEO" } }
+          ]
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#portfolio",
+        "name": "Featured Projects by AP Web Designer",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Prince Pharma", "url": "https://anshprasad668-arch.github.io/Prince-Pharma-Bihar-Saran/" },
+          { "@type": "ListItem", "position": 2, "name": "AP Study Hub", "url": "https://ap-study-hub-bd1g.onrender.com/" },
+          { "@type": "ListItem", "position": 3, "name": "AP Assistant", "url": "https://anshprasad668-arch.github.io/AP-Assistant/" },
+          { "@type": "ListItem", "position": 4, "name": "Cell Study Material", "url": "https://anshprasad668-arch.github.io/Cell-Study-material/" },
+          { "@type": "ListItem", "position": 5, "name": "Clock Orbit (Ansh Orbit)", "url": "https://anshprasad668-arch.github.io/ansh-orbit/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is the founder of AP Web Designer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AP Web Designer was founded by Ansh Prasad, a 14-year-old Class 9 student, web designer, and developer based in India."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What services does AP Web Designer provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AP Web Designer builds custom responsive websites, UI/UX designs, business and portfolio sites, bilingual Hindi & English websites, online catalogs, AI web tools, and technical SEO setups."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a website cost at AP Web Designer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing starts under ₹5,000 for focused landing pages or portfolios, ₹5,000–₹15,000 for multi-page business websites, and above ₹15,000 for custom platforms, stores, or AI web features. Use the interactive estimator on this page for a quick quote."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can AP Web Designer build bilingual Hindi and English websites?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AP Web Designer builds bilingual Hindi and English websites—like the live Prince Pharma pharmacy wholesaler site—with clean language switching and mobile-first layouts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I contact or hire AP Web Designer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You talk directly with founder Ansh Prasad via WhatsApp (+91 7982466366), email (apwebdesigner271@gmail.com), the contact form on this page, or the official Hire Me Google Form."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does AP Web Designer have an Android app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The official AP Web Designer v1.2 Android app APK is available for direct download from the website footer and portfolio section."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="AP Web Designer Home">
+        <img src="assets/ap-circle.webp" alt="AP Web Designer Logo" class="brand-logo" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">AP Web Designer</span>
+          <span class="brand-sub">by Ansh Prasad</span>
+        </span>
+      </a>
 
-
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-<link rel="stylesheet" href="style.css?v=6">
-
-
-  
-
-<title>AP Web Designer | Web Design, AI & Technology by Ansh Prasad</title><meta name="description" content="AP Web Designer, founded by Ansh Prasad in India, builds responsive websites with UI/UX design and SEO. See projects and get in touch."><link rel="canonical" href="https://anshprasad668-arch.github.io/ap-web-designer/"><link rel="icon" href="favicon.png?v=5"><meta property="og:title" content="AP Web Designer | Web Design, AI & Technology by Ansh Prasad"><meta property="og:description" content="AP Web Designer, founded by Ansh Prasad in India, builds responsive websites with UI/UX design and SEO. See projects and get in touch."><meta property="og:url" content="https://anshprasad668-arch.github.io/ap-web-designer/"><meta property="og:image" content="https://anshprasad668-arch.github.io/ap-web-designer/ap-web-designer-logo.png"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#org", "name": "AP Web Designer", "url": "https://anshprasad668-arch.github.io/ap-web-designer/", "logo": "https://anshprasad668-arch.github.io/ap-web-designer/ap-web-designer-logo.png", "email": "apwebdesigner271@gmail.com", "slogan": "Web Design, AI & Technology", "founder": {"@id": "https://anshprasad668-arch.github.io/ap-web-designer/#ansh"}, "sameAs": ["https://www.instagram.com/apwebdesigner_official/"]}, {"@type": "Person", "@id": "https://anshprasad668-arch.github.io/ap-web-designer/#ansh", "name": "Ansh Prasad", "jobTitle": "Web Designer and Web Developer", "image": "https://anshprasad668-arch.github.io/ap-web-designer/ansh-prasad-founder.jpg", "url": "https://anshprasad668-arch.github.io/ap-web-designer/about.html", "worksFor": {"@id": "https://anshprasad668-arch.github.io/ap-web-designer/#org"}, "sameAs": ["https://in.linkedin.com/in/ansh-prasad-9a5508425", "https://github.com/anshprasad668-arch"]}]}</script></head>
-<body><div id="loader"><div class="o" style="--d:0s"><img src="prince-pharma-website.jpg" alt=""></div><div class="o" style="--d:-2s"><p><i>Demo sample</i>“Fast and modern website.”</p></div><div class="o" style="--d:-4s"><img src="ap-study-hub-website.jpg" alt=""></div><div class="o" style="--d:-6s"><p><i>Demo sample</i>“Clean, beautiful design.”</p></div><div class="o" style="--d:-8s"><img src="prince-pharma-website.jpg" alt=""></div><div class="o" style="--d:-10s"><p><i>Demo sample</i>“Works great on mobile.”</p></div><div class="ring"><img src="ap-circle.png" alt=""></div><b>AP Web Designer</b><button onclick="this.parentNode.remove()">Skip</button></div>
-
-<!-- ================= HEADER ================= -->
-<header class="header">
-
-    <div class="logo-box">
-        <img src="APP icon.png" alt="Logo" class="logo">
-        <div class="brand">
-            <h2>AP Web Designer</h2>
-            <p>by Ansh Prasad</p>
-        </div>
-    </div>
-
-    <nav class="navbar" id="navbar">
-        <a href="#home" class="active">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="#portfolio">Portfolio</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#craft">Process</a>
+        <a href="#estimator">Estimate</a>
+        <a href="#founder">Founder</a>
+        <a href="about.html">About</a>
         <a href="#contact">Contact</a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfKzFpFj_bSSVUwFM4xOYINXNnNvgMiUh8vZ_Mq1gtdhADGGg/viewform?usp=publish-editor" class="btn nav-hire-btn">Hire Me</a>
-    </nav>
+      </nav>
 
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfKzFpFj_bSSVUwFM4xOYINXNnNvgMiUh8vZ_Mq1gtdhADGGg/viewform?usp=publish-editor" class="btn desktop-hire-btn">Hire Me</a>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="cmdOpenBtn" aria-label="Open quick command menu">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span class="cmd-kbd">⌘K</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch color theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Start Project</a>
+        <button type="button" class="menu-btn" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-    </button>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-name">AP Web Designer</span>
+        <button type="button" class="icon-btn" id="drawerClose" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#craft">Process</a>
+        <a href="#estimator">Cost Estimator</a>
+        <a href="#founder">Founder Story</a>
+        <a href="about.html">About Ansh Prasad</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <a href="https://wa.me/917982466366" class="btn btn-gold" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+        <a href="https://github.com/anshprasad668-arch/ap-web-designer/raw/refs/heads/main/ap%20web%20designer%20v1.2.apk" class="btn btn-outline" download>
+          <i class="fa-solid fa-mobile-screen"></i> Download App v1.2
+        </a>
+      </div>
+    </div>
+  </div>
 
-</header>
-
-<!-- ================= HERO ================= -->
-<section id="home" class="hero">
-
-    <div class="hero-left">
-
-        <h1 class="big">AP Web Designer</h1><h2>Founded by Ansh Prasad</h2>
-
-        <p>
-            I am in class 9th. I build beautiful websites with premium UI,
-            modern animations, responsive layouts and SEO optimisation.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfKzFpFj_bSSVUwFM4xOYINXNnNvgMiUh8vZ_Mq1gtdhADGGg/viewform?usp=publish-editor" class="btn primary-btn">Hire Me</a>
-            <a href="https://anshprasad668-arch.github.io/AP-Assistant/" class="btn secondary-btn">AP Assistant</a>
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta-line">Web Design, AI &amp; Technology</div>
+          <h1 class="hero-title">
+            AP Web Designer
+            <span class="hero-serif">built to rank &amp; impress.</span>
+          </h1>
+          <p class="hero-desc">
+            Founded by <strong>Ansh Prasad</strong> — a 14-year-old Class 9 student and self-taught developer in India. Crafting fast, mobile-first websites with sharp UI/UX, fluid animations, AI features, and Google-ready SEO.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-gold">
+              Start a Project <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#work" class="btn btn-outline">
+              Explore Work
+            </a>
+            <a href="https://anshprasad668-arch.github.io/AP-Assistant/" class="btn btn-outline" target="_blank" rel="noopener">
+              Try AP Assistant
+            </a>
+          </div>
+          <div class="hero-foot-meta">
+            <span><i class="live-dot"></i> Available for new websites</span>
+            <span id="liveIstClock">IST · --:--:--</span>
+            <a href="https://github.com/anshprasad668-arch/ap-web-designer/raw/refs/heads/main/ap%20web%20designer%20v1.2.apk" download>
+              Android APK v1.2 ↓
+            </a>
+          </div>
         </div>
 
-    </div>
-
-    <div class="hero-right"><div class="stage3d" aria-label="Drag to rotate the laptop"><div class="rig"><div class="lp"><div class="lid"><div class="face"><u></u><nav><span>AP</span><span>Home &nbsp; Work &nbsp; Services &nbsp; Contact</span></nav><img src="ap-circle.png" alt="AP Web Designer logo"><b>AP Web Designer</b><span>Founded by Ansh Prasad</span><em>View my work</em></div><div class="rear">AP</div></div><div class="deck"><div class="kb"></div><div class="pad"></div></div></div></div></div><p class="hint">Drag to rotate</p></div></section>
-
-<!-- ================= SKILLS ================= -->
-<section id="skills" class="skills">
-
-    <div class="section-heading">
-        <span>MY SKILLS</span>
-        <h2>Technologies I Work With</h2>
-        <p>I build fast, modern and responsive websites using the latest technologies.</p>
-    </div>
-
-    <div class="skills-container">
-
-        <div class="skill-card">
-            <div class="skill-header"><span>HTML5</span><span>95%</span></div>
-            <div class="progress"><div class="progress-bar html"></div></div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-header"><span>CSS3</span><span>90%</span></div>
-            <div class="progress"><div class="progress-bar css"></div></div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-header"><span>JavaScript</span><span>85%</span></div>
-            <div class="progress"><div class="progress-bar js"></div></div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-header"><span>Responsive Design</span><span>100%</span></div>
-            <div class="progress"><div class="progress-bar responsive"></div></div>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-header"><span>SEO Optimisation</span><span>90%</span></div>
-            <div class="progress"><div class="progress-bar seo"></div></div>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
-<section class="experience">
-
-    <div class="section-heading">
-        <span>WHY CHOOSE ME</span>
-        <h2>Professional Quality You Can Trust</h2>
-    </div>
-
-    <div class="experience-grid">
-        <div class="exp-box"><h2>Live</h2><p>Projects You Can Open</p></div>
-        <div class="exp-box"><h2>100%</h2><p>Responsive Websites</p></div>
-        <div class="exp-box"><h2>24/7</h2><p>Support Available</p></div>
-        <div class="exp-box"><h2>SEO</h2><p>Optimised Websites</p></div>
-    </div>
-
-</section>
-
-<!-- ================= ABOUT ================= -->
-<section id="about" class="about">
-
-    <div class="section-heading">
-        <span>ABOUT ME</span>
-        <h2>Building Modern Websites That Grow Businesses</h2>
-    </div>
-
-    <div class="about-container">
-
-        <div class="about-image">
-            <div class="image-box">
-                <img src="Ansh prasad.png" alt="Ansh Prasad">
+        <!-- Interactive 3D Showcase Stage -->
+        <div class="hero-stage">
+          <div class="showcase-card" id="heroShowcase" aria-label="Interactive live project preview">
+            <div class="showcase-sheen" aria-hidden="true"></div>
+            <div class="showcase-chrome">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-url" id="showcaseUrl">anshprasad668-arch.github.io/Prince-Pharma</div>
+              <span class="window-badge" id="showcaseBadge">Live</span>
             </div>
+            <div class="showcase-viewport">
+              <img id="showcaseImg" src="assets/prince-pharma.webp" alt="Prince Pharma website built by AP Web Designer" width="1200" height="606" fetchpriority="high">
+            </div>
+            <div class="showcase-info">
+              <div>
+                <h3 id="showcaseTitle">Prince Pharma</h3>
+                <p id="showcaseDesc">Bilingual Hindi &amp; English wholesale website</p>
+              </div>
+              <a id="showcaseLink" href="https://anshprasad668-arch.github.io/Prince-Pharma-Bihar-Saran/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                Open <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+            <div class="showcase-tabs" role="tablist" aria-label="Switch featured preview">
+              <button type="button" class="showcase-tab is-active" data-slide="0" role="tab" aria-selected="true">Prince Pharma</button>
+              <button type="button" class="showcase-tab" data-slide="1" role="tab" aria-selected="false">AP Study Hub</button>
+              <button type="button" class="showcase-tab" data-slide="2" role="tab" aria-selected="false">AP Assistant</button>
+              <button type="button" class="showcase-tab" data-slide="3" role="tab" aria-selected="false">Clock Orbit</button>
+            </div>
+          </div>
+          <div class="hero-substrip">
+            <span>Move cursor to tilt</span>
+            <span>Interactive Showcase · 01–04</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= IMPACT METRICS ================= -->
+    <div class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="metric-item" data-reveal>
+          <div class="metric-val">14 yrs</div>
+          <div class="metric-label">Founder age · Class 9 Student</div>
+        </div>
+        <div class="metric-item" data-reveal style="--delay: 80ms">
+          <div class="metric-val">5+ Live</div>
+          <div class="metric-label">Deployed websites, AI &amp; apps</div>
+        </div>
+        <div class="metric-item" data-reveal style="--delay: 160ms">
+          <div class="metric-val">100%</div>
+          <div class="metric-label">Mobile-first responsive builds</div>
+        </div>
+        <div class="metric-item" data-reveal style="--delay: 240ms">
+          <div class="metric-val">Direct</div>
+          <div class="metric-label">Talk straight with Ansh Prasad</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= MARQUEE TICKER ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML5 &amp; Semantic Structure</span>
+        <span>Modern CSS Animations</span>
+        <span>Vanilla JavaScript</span>
+        <span>UI/UX Systems</span>
+        <span>Technical SEO &amp; Schema</span>
+        <span>Bilingual Hindi / English</span>
+        <span>AI Web Interfaces</span>
+        <span>Android App APKs</span>
+        <span>HTML5 &amp; Semantic Structure</span>
+        <span>Modern CSS Animations</span>
+        <span>Vanilla JavaScript</span>
+        <span>UI/UX Systems</span>
+        <span>Technical SEO &amp; Schema</span>
+        <span>Bilingual Hindi / English</span>
+        <span>AI Web Interfaces</span>
+        <span>Android App APKs</span>
+      </div>
+    </div>
+
+    <!-- ================= SELECTED WORK ================= -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2>Projects you can <em>actually open</em></h2>
+          </div>
+          <p>Real websites, learning platforms, AI tools, and an Android app designed and shipped by Ansh Prasad. Filter by category or open any case study.</p>
         </div>
 
-        <div class="about-content">
-            <h3>Hello! I'm <span>Ansh Prasad</span></h3>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category" data-reveal>
+          <button type="button" class="filter-btn is-active" data-filter="all">All (7)</button>
+          <button type="button" class="filter-btn" data-filter="business">Business</button>
+          <button type="button" class="filter-btn" data-filter="education">Education</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI &amp; Apps</button>
+          <button type="button" class="filter-btn" data-filter="creative">Creative</button>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- 1. Prince Pharma -->
+          <article class="work-card" data-category="business" data-reveal>
+            <div class="work-media">
+              <img src="assets/prince-pharma.webp" alt="Prince Pharma bilingual pharmacy wholesaler website screenshot" width="1200" height="606" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>Business · Bilingual</span>
+                <span class="work-status is-live">● Live</span>
+              </div>
+              <h3>Prince Pharma</h3>
+              <p>Pharmacy wholesaler website in Saran, Bihar with full Hindi and English language switching, discount banners, and instant WhatsApp ordering.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://anshprasad668-arch.github.io/Prince-Pharma-Bihar-Saran/" target="_blank" rel="noopener">
+                  Live Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="prince-pharma">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. AP Study Hub -->
+          <article class="work-card" data-category="education" data-reveal style="--delay: 70ms">
+            <div class="work-media">
+              <img src="assets/ap-study-hub.webp" alt="AP Study Hub student learning platform screenshot" width="1200" height="607" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>Education · Platform</span>
+                <span class="work-status is-live">● Live</span>
+              </div>
+              <h3>AP Study Hub</h3>
+              <p>Student learning hub built for lectures, structured revision notes, live class links, and practice workflows in a clean interface.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://ap-study-hub-bd1g.onrender.com/" target="_blank" rel="noopener">
+                  Live Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="ap-study-hub">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. AP Assistant -->
+          <article class="work-card" data-category="ai" data-reveal style="--delay: 140ms">
+            <div class="work-media">
+              <img src="assets/ap-assistant.webp" alt="AP Assistant AI web app concept preview" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>AI Web App</span>
+                <span class="work-status is-live">● Live</span>
+              </div>
+              <h3>AP Assistant</h3>
+              <p>Interactive AI-powered assistant web app designed for fast answers, smooth mobile ergonomics, and everyday utility.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://anshprasad668-arch.github.io/AP-Assistant/" target="_blank" rel="noopener">
+                  Launch App <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="ap-assistant">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Cell Study Material -->
+          <article class="work-card" data-category="education" data-reveal>
+            <div class="work-media">
+              <img src="assets/cell-study-material.webp" alt="Cell Study Material educational portal screenshot" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>Education · Portal</span>
+                <span class="work-status is-live">● Live</span>
+              </div>
+              <h3>Cell Study Material</h3>
+              <p>Chapter-focused biology portal featuring complete notes, key revision points, DPP practice questions, and interactive quiz feedback.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://anshprasad668-arch.github.io/Cell-Study-material/" target="_blank" rel="noopener">
+                  Live Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="cell-study">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Clock Orbit -->
+          <article class="work-card" data-category="creative" data-reveal style="--delay: 70ms">
+            <div class="work-media">
+              <img src="assets/clock-orbit.webp" alt="Clock Orbit live IST focus clock website screenshot" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>Creative · Motion</span>
+                <span class="work-status is-live">● Live</span>
+              </div>
+              <h3>Clock Orbit (Ansh Orbit)</h3>
+              <p>Atmospheric starry focus clock running live Indian Standard Time (IST) with motivational study reminders and distraction-free design.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://anshprasad668-arch.github.io/ansh-orbit/" target="_blank" rel="noopener">
+                  Live Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="clock-orbit">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. AP Web Designer App -->
+          <article class="work-card" data-category="ai" data-reveal style="--delay: 140ms">
+            <div class="work-media">
+              <img src="assets/ap-mobile-app.webp" alt="AP Web Designer Android app v1.2 preview" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>Android App · v1.2</span>
+                <span class="work-status is-live">● Download</span>
+              </div>
+              <h3>AP Web Designer App</h3>
+              <p>Native Android APK wrapper to explore AP Web Designer projects, services, and direct contact tools right from your phone.</p>
+              <div class="work-foot">
+                <a class="work-link" href="https://github.com/anshprasad668-arch/ap-web-designer/raw/refs/heads/main/ap%20web%20designer%20v1.2.apk" download>
+                  Download APK <i class="fa-solid fa-download"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="ap-app">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. AP AI Website Maker -->
+          <article class="work-card" data-category="ai" data-reveal>
+            <div class="work-media">
+              <img src="assets/ap-ai-maker.webp" alt="AP AI Website Maker upcoming visual builder preview" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-top">
+                <span>AI Builder · R&amp;D</span>
+                <span class="work-status">In Development</span>
+              </div>
+              <h3>AP AI Website Maker</h3>
+              <p>Upcoming browser-based builder exploring automated wireframe-to-code generation for small businesses and creators.</p>
+              <div class="work-foot">
+                <a class="work-link" href="#contact">
+                  Get Early Access <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <button type="button" class="work-details-btn" data-project="ap-ai-maker">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Services</span>
+            <h2>Everything to launch <em>sharper</em></h2>
+          </div>
+          <p>Click any service below to see exact deliverables and how AP Web Designer builds it for speed, clarity, and search visibility.</p>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <div class="service-row is-open" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="true">
+              <span class="service-num">01</span>
+              <span class="service-title">UI/UX &amp; Interface Design</span>
+              <span class="service-summary">Clean layouts, strong typography, and mobile-first user journeys.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>Wireframes &amp; Structure</span>
+                    <span>Color &amp; Font System</span>
+                    <span>Mobile-First Screens</span>
+                    <span>Micro-Interactions</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-row" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="service-num">02</span>
+              <span class="service-title">Custom Web Development</span>
+              <span class="service-summary">Hand-coded HTML5, CSS3, and JavaScript with buttery animations.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>Clean Semantic Code</span>
+                    <span>Fast Load Times</span>
+                    <span>Zero Bloat</span>
+                    <span>GitHub Pages / Cloud Deploy</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-row" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="service-num">03</span>
+              <span class="service-title">Business &amp; Portfolio Sites</span>
+              <span class="service-summary">High-trust websites for local shops, wholesalers, students, and creators.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>Hindi &amp; English Bilingual</span>
+                    <span>WhatsApp Lead Buttons</span>
+                    <span>Contact Form Setup</span>
+                    <span>Custom Domain Ready</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-row" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="service-num">04</span>
+              <span class="service-title">Online Stores &amp; Catalogs</span>
+              <span class="service-summary">Showcase products clearly with friction-free WhatsApp or form orders.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>Filterable Product Grid</span>
+                    <span>Quick Inquiry Flow</span>
+                    <span>Offer Banners</span>
+                    <span>Mobile Checkout UX</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-row" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="service-num">05</span>
+              <span class="service-title">AI-Powered Web Tools</span>
+              <span class="service-summary">Interactive assistants, study portals, and smart browser utilities.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>Chat &amp; Assistant UI</span>
+                    <span>Interactive Calculators</span>
+                    <span>Study &amp; Quiz Portals</span>
+                    <span>Android APK Packaging</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-row" data-reveal>
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="service-num">06</span>
+              <span class="service-title">Redesign &amp; Technical SEO</span>
+              <span class="service-summary">Make existing sites faster, prettier, and ready to rank on Google.</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-panel-content">
+                  <div class="service-deliverables">
+                    <span>JSON-LD Schema Markup</span>
+                    <span>Sitemap &amp; Robots.txt</span>
+                    <span>WebP Image Optimization</span>
+                    <span>Open Graph Cards</span>
+                  </div>
+                  <a href="#estimator" class="btn btn-outline btn-sm">Estimate This →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CRAFT / 3D LAYERS ================= -->
+    <section id="craft" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">How It's Made</span>
+            <h2>Three layers, one <em>fast website</em></h2>
+          </div>
+          <p>Drag the interactive 3D stack to inspect how every AP Web Designer build moves from blueprint to visual polish to clean production code.</p>
+        </div>
+
+        <div class="craft-grid">
+          <div class="layers-stage" id="layersStage" aria-label="Interactive 3D website layers model">
+            <div class="layers-stack is-auto" id="layersStack" style="--spread: 1;">
+              <div class="layer-plate layer-wire" style="--z: -80px;">
+                <strong>01 · Wireframe</strong>
+                <div class="layer-bars"><i></i><i></i><i></i></div>
+              </div>
+              <div class="layer-plate layer-ui" style="--z: 0px;">
+                <strong>02 · UI System</strong>
+                <div class="layer-ui-blocks"><span></span><span></span></div>
+              </div>
+              <div class="layer-plate layer-code" style="--z: 80px;">
+                <strong>03 · Code</strong>
+                <code><em>&lt;section&gt;</em><br>&nbsp;&nbsp;<em>&lt;h1&gt;</em>AP Web<em>&lt;/h1&gt;</em><br>&nbsp;&nbsp;// 100% responsive<br><em>&lt;/section&gt;</em></code>
+              </div>
+            </div>
+            <div class="layers-controls">
+              <span>Drag to rotate 3D</span>
+              <div class="layers-toggle-group">
+                <button type="button" class="mini-btn is-active" id="explodeBtn">Explode</button>
+                <button type="button" class="mini-btn" id="collapseBtn">Stack</button>
+                <button type="button" class="mini-btn" id="resetLayersBtn">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="craft-steps" data-reveal>
+            <div class="craft-step">
+              <span class="craft-step-num">01</span>
+              <div>
+                <h3>Structure &amp; Wireframe</h3>
+                <p>Every project starts with a sharp content hierarchy so visitors understand what you offer within 3 seconds — and Google understands every heading.</p>
+              </div>
+            </div>
+            <div class="craft-step">
+              <span class="craft-step-num">02</span>
+              <div>
+                <h3>Visual Design &amp; Motion</h3>
+                <p>Curated typography, balanced whitespace, dark/light contrast, and purposeful scroll &amp; hover animations that feel responsive instead of heavy.</p>
+              </div>
+            </div>
+            <div class="craft-step">
+              <span class="craft-step-num">03</span>
+              <div>
+                <h3>Production Code &amp; SEO</h3>
+                <p>Clean HTML, CSS, JavaScript, compressed WebP images, structured JSON-LD Schema, sitemap, and mobile testing on real screen sizes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE COST ESTIMATOR ================= -->
+    <section id="estimator" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Interactive Tool</span>
+            <h2>Instant project <em>estimate</em></h2>
+          </div>
+          <p>Pick what you need to see a realistic budget range and timeline in seconds — then send it straight to Ansh on WhatsApp or pre-fill the inquiry form.</p>
+        </div>
+
+        <div class="estimator-wrap" data-reveal>
+          <div class="estimator-panel">
+            <div class="est-group">
+              <span class="est-label">1. What are we building?</span>
+              <div class="est-options" id="estTypes">
+                <button type="button" class="est-opt is-selected" data-base="3500" data-days="4" data-name="Landing / Portfolio">
+                  <strong>Landing / Portfolio</strong>
+                  <small>Personal brand or focused launch page</small>
+                </button>
+                <button type="button" class="est-opt" data-base="7500" data-days="7" data-name="Business Website">
+                  <strong>Business Website</strong>
+                  <small>Multi-section site for shops &amp; services</small>
+                </button>
+                <button type="button" class="est-opt" data-base="12000" data-days="12" data-name="Online Store / Catalog">
+                  <strong>Online Store / Catalog</strong>
+                  <small>Products, filters &amp; WhatsApp order flow</small>
+                </button>
+                <button type="button" class="est-opt" data-base="15000" data-days="14" data-name="AI / Study Web App">
+                  <strong>AI / Study Web App</strong>
+                  <small>Interactive web app or custom portal</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <span class="est-label">2. Number of pages / sections</span>
+              <div class="est-range-row">
+                <input type="range" id="estPages" class="est-range" min="1" max="10" value="4" aria-label="Number of pages">
+                <span class="est-range-val" id="estPagesVal">4 pages</span>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <span class="est-label">3. Optional upgrades</span>
+              <div class="est-options is-chips" id="estAddons">
+                <button type="button" class="est-chip" data-price="1500" data-days="2" data-label="Technical SEO & Schema">Technical SEO &amp; Schema</button>
+                <button type="button" class="est-chip" data-price="2000" data-days="2" data-label="Bilingual Hindi/English">Bilingual Hindi / English</button>
+                <button type="button" class="est-chip" data-price="1800" data-days="2" data-label="Advanced Animations">Advanced Animations</button>
+                <button type="button" class="est-chip" data-price="1000" data-days="1" data-label="WhatsApp Lead Setup">WhatsApp Lead Setup</button>
+                <button type="button" class="est-chip" data-price="3000" data-days="3" data-label="Android APK Wrapper">Android APK Wrapper</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="estimator-summary" aria-live="polite">
+            <div class="sum-kicker">Estimated Range</div>
+            <div class="sum-price" id="sumPrice">₹5,000 – ₹7,000</div>
+            <div class="sum-time" id="sumTime">Estimated delivery: 5–7 days</div>
+            <ul class="sum-list" id="sumList">
+              <li><span>Project type</span><span id="sumType">Landing / Portfolio</span></li>
+              <li><span>Scope</span><span id="sumPages">4 pages</span></li>
+              <li><span>Upgrades</span><span id="sumUpgrades">None selected</span></li>
+            </ul>
+            <div class="sum-actions">
+              <a id="sumWhatsAppBtn" href="https://wa.me/917982466366" target="_blank" rel="noopener" class="btn btn-gold">
+                <i class="fab fa-whatsapp"></i> Send on WhatsApp
+              </a>
+              <button type="button" id="sumFillFormBtn" class="btn btn-outline">
+                Fill Contact Form Instead
+              </button>
+            </div>
+            <p class="sum-note">This is an instant planning estimate. Final pricing is confirmed directly after chatting about your exact content and goals.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOUNDER SPOTLIGHT ================= -->
+    <section id="founder" class="section">
+      <div class="container">
+        <div class="founder-grid">
+          <div class="founder-visual" data-reveal>
+            <div class="founder-frame">
+              <img src="assets/ansh-prasad-founder.webp" alt="Ansh Prasad, 14-year-old Class 9 student and founder of AP Web Designer" width="800" height="800" loading="lazy" decoding="async">
+            </div>
+            <div class="founder-caption">
+              <span>Ansh Prasad · Founder</span>
+              <span>Class 9 · Age 14 · India</span>
+            </div>
+          </div>
+
+          <div class="founder-copy" data-reveal style="--delay: 100ms">
+            <span class="eyebrow">Meet The Founder</span>
+            <h2>14 years old. Studying in Class 9. <em>Shipping real code.</em></h2>
             <p>
-                I design and develop premium websites that are modern,
-                responsive, fast and SEO-friendly. My goal is to help
-                businesses grow with a strong online presence.
+              I'm <strong>Ansh Prasad</strong>, founder of <strong>AP Web Designer</strong>. While studying in Class 9 in India, I started designing and coding real websites for real people — from the bilingual <strong>Prince Pharma</strong> wholesaler site to student platforms like <strong>AP Study Hub</strong> and AI tools like <strong>AP Assistant</strong>.
             </p>
-            <a href="about.html" class="btn primary-btn">Read More About Me</a>
+            <p>
+              My focus is simple: build websites that look sharp on every screen, load fast on mobile networks, and follow real technical SEO so businesses and creators can be found on Google.
+            </p>
+
+            <div class="skills-bars" id="skillsBars">
+              <div>
+                <div class="skill-item-head"><span>HTML5 &amp; Semantics</span><span>95%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="95%"></div></div>
+              </div>
+              <div>
+                <div class="skill-item-head"><span>CSS3 &amp; Animations</span><span>92%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="92%"></div></div>
+              </div>
+              <div>
+                <div class="skill-item-head"><span>JavaScript &amp; Interactivity</span><span>86%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="86%"></div></div>
+              </div>
+              <div>
+                <div class="skill-item-head"><span>Responsive UI/UX</span><span>100%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="100%"></div></div>
+              </div>
+              <div>
+                <div class="skill-item-head"><span>Technical SEO &amp; Schema</span><span>92%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="92%"></div></div>
+              </div>
+              <div>
+                <div class="skill-item-head"><span>AI Integration &amp; Apps</span><span>82%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="82%"></div></div>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <a href="about.html" class="btn btn-primary">Read Full Story <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://in.linkedin.com/in/ansh-prasad-9a5508425" target="_blank" rel="noopener" class="btn btn-outline">
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+            </div>
+          </div>
         </div>
 
-    </div>
+        <!-- Interactive Mini-Terminal -->
+        <div class="terminal-card" data-reveal>
+          <div class="terminal-top">
+            <span>ansh@ap-web-designer:~$ — interactive console</span>
+            <div class="terminal-quick">
+              <button type="button" data-cmd="about">about</button>
+              <button type="button" data-cmd="projects">projects</button>
+              <button type="button" data-cmd="seo">seo</button>
+              <button type="button" data-cmd="contact">contact</button>
+              <button type="button" data-cmd="clear">clear</button>
+            </div>
+          </div>
+          <div class="terminal-body" id="terminalBody" aria-live="polite">
+            <div class="term-line term-muted">Welcome to AP Web Designer CLI v2.0. Type <span class="term-accent">help</span> or click a command above.</div>
+          </div>
+          <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+            <span class="term-prompt">$</span>
+            <input type="text" id="terminalInput" placeholder="Try: about, projects, skills, seo, app, contact, help" aria-label="Interactive terminal command">
+          </form>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <!-- ================= FAQ (SEO + People Also Ask) ================= -->
+    <section id="faq" class="section section-alt">
+      <div class="container faq-wrap">
+        <div data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2 style="font-family:var(--font-display);font-size:clamp(1.9rem,3.6vw,2.9rem);font-weight:600;letter-spacing:-0.035em;line-height:1.08;margin-bottom:14px;">
+            Common questions
+          </h2>
+          <p style="color:var(--text-secondary);max-width:34ch;">Clear answers about AP Web Designer, founder Ansh Prasad, pricing, timelines, and working together.</p>
+        </div>
 
-<!-- ================= SERVICES ================= -->
-<section id="services" class="more"><div class="section-heading"><h2>Services</h2><p>Six things I can build for you.</p></div><div class="mg"><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g2)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="35" y="38" width="45" height="55" rx="5"/><rect x="90" y="38" width="35" height="22" rx="5"/><circle cx="108" cy="80" r="13"/></g></svg><h3>UI/UX Design</h3><p>Wireframes, colours and screens that are easy to use.</p></div><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g3" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g3)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 45L35 65l25 20M100 45l25 20-25 20M88 38L72 92"/></g></svg><h3>Website Development</h3><p>Responsive sites in HTML, CSS and JavaScript.</p></div><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g1" x2="1" y2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g1)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M80 95V40M62 58l18-20 18 20M45 98h70"/></g></svg><h3>Business & Portfolio</h3><p>Landing pages and sites to show your work.</p></div><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g2)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 45h15l10 35h40l10-26H60M70 94h1M100 94h1"/></g></svg><h3>Online Stores</h3><p>Product pages with a simple way to order.</p></div><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g3" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g3)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M80 34l8 24 24 8-24 8-8 24-8-24-24-8 24-8zM118 34v16M110 42h16"/></g></svg><h3>AI Websites</h3><p>Websites with AI features built in.</p></div><div class="mc"><svg class="art" viewBox="0 0 160 120" aria-hidden="true"><defs><linearGradient id="g0" x2="1" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><rect width="160" height="120" rx="14" fill="url(#g0)"/><rect x="18" y="16" width="124" height="96" rx="9" fill="#0005"/><path d="M26 25h3M35 25h3M44 25h3" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="70" cy="62" r="22"/><path d="M87 79l20 20"/></g></svg><h3>Redesign & SEO</h3><p>A fresh look, faster pages and search setup.</p></div></div></section><section class="more"><div class="section-heading"><h2>How a website is made</h2><p>Three layers, one website. Drag the model to turn it.</p></div><div class="made"><div class="layers"><div class="stack"><div style="--z:-100px"><s></s><s></s><s></s>Wireframe</div><div style="--z:0px"><s></s><s></s><s></s>UI design</div><div style="--z:100px"><code>&lt;header&gt;<br>&nbsp;&lt;h1&gt;AP&lt;/h1&gt;<br>&lt;/header&gt;</code>Code</div></div></div><ol><li><h3>Wireframe</h3><p>A simple plan of where the heading, pictures and buttons go.</p></li><li><h3>UI design</h3><p>Colours, fonts and spacing that make it easy to use.</p></li><li><h3>Code</h3><p>HTML, CSS and JavaScript turn the design into a working page.</p></li></ol></div></section>
+        <div class="faq-list" id="faqList" data-reveal>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Who is the founder of AP Web Designer?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>AP Web Designer was founded by <strong>Ansh Prasad</strong>, a 14-year-old Class 9 student, web designer, and developer based in India. When you reach out, you communicate directly with Ansh.</p>
+              </div>
+            </div>
+          </div>
 
-<!-- ================= PORTFOLIO ================= -->
-<section id="portfolio" class="portfolio">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What services does AP Web Designer provide?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Custom responsive websites, UI/UX design, business and portfolio sites, bilingual Hindi &amp; English websites, online catalogs, AI web tools, Android APK wrappers, and technical SEO setups.</p>
+              </div>
+            </div>
+          </div>
 
-    <div class="section-heading">
-        <span>MY PORTFOLIO</span>
-        <h2>Featured Projects</h2>
-        <p>Some modern websites I've designed and developed.</p>
-    </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How much does a website cost at AP Web Designer?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Focused landing pages and portfolios start under ₹5,000, multi-page business websites typically range from ₹5,000 to ₹15,000, and custom stores or AI web apps are quoted above ₹15,000 based on features.</p>
+              </div>
+            </div>
+          </div>
 
-    <div class="portfolio-grid"><div class="portfolio-card"><img src="prince-pharma-website.jpg" alt="Prince Pharma preview" loading="lazy"><div class="portfolio-overlay"><h3>Prince Pharma</h3><p>Pharmacy wholesaler website in Hindi and English.</p><small>Website</small><div class="portfolio-buttons"><a class="project-btn" href="https://anshprasad668-arch.github.io/Prince-Pharma-Bihar-Saran/" target="_blank" rel="noopener">Live Website</a></div></div></div><div class="portfolio-card"><img src="ap-study-hub-website.jpg" alt="AP Study Hub preview" loading="lazy"><div class="portfolio-overlay"><h3>AP Study Hub</h3><p>Lectures, notes and practice.</p><small>Learning website</small><div class="portfolio-buttons"><a class="project-btn" href="https://ap-study-hub-bd1g.onrender.com/" target="_blank" rel="noopener">Live Website</a></div></div></div><div class="portfolio-card"><img src="ap-web-designer-logo.png" alt="AP AI Website Maker preview" loading="lazy"><div class="portfolio-overlay"><h3>AP AI Website Maker</h3><p>An AI tool for making websites.</p><small>AI</small><div class="portfolio-buttons"><span class="project-btn">Coming Soon</span></div></div></div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can you build bilingual Hindi and English websites?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Yes! A great example is the live <strong>Prince Pharma</strong> wholesale website, featuring clean Hindi and English language switching so customers can browse comfortably in their preferred language.</p>
+              </div>
+            </div>
+          </div>
 
-        <div class="portfolio-card">
-            <img src="Screenshot 2026-07-25 144821.png" alt="Business Website">
-            <div class="portfolio-overlay">
-                <h3>Business Website</h3>
-                <p>Modern responsive business website with premium UI.</p>
-                <div class="portfolio-buttons">
-                    <a href="https://anshprasad668-arch.github.io/Cell-Study-material/" class="project-btn" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-eye"></i> Live Demo
-                    </a>
-                    
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How can I contact or hire AP Web Designer?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Message Ansh directly on WhatsApp at +91 7982466366, email apwebdesigner271@gmail.com, submit the project form right below, or fill out the Hire Me Google Form.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Does AP Web Designer have an Android app?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Yes — AP Web Designer App v1.2 is available as a direct Android APK download from the portfolio card and footer links on this website.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div data-reveal>
+          <span class="eyebrow">Contact</span>
+          <h2 style="font-family:var(--font-display);font-size:clamp(2.1rem,4vw,3.3rem);font-weight:600;letter-spacing:-0.04em;line-height:1.05;margin-bottom:16px;">
+            Let's build your next <em>standout site</em>
+          </h2>
+          <p style="color:var(--text-secondary);max-width:44ch;">Tell me about your business, school project, portfolio, or AI idea. You get a direct reply from founder Ansh Prasad.</p>
+
+          <div class="contact-cards">
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <small>Email</small>
+                  <span>apwebdesigner271@gmail.com</span>
                 </div>
+              </div>
+              <button type="button" class="mini-btn" data-copy="apwebdesigner271@gmail.com">Copy</button>
             </div>
-        </div>
 
-        <div class="portfolio-card">
-            <img src="Screenshot 2026-07-25 145038.png" alt="Portfolio Website">
-            <div class="portfolio-overlay">
-                <h3>Clock Orbit Website</h3>
-                <p>Creative portfolio with glassmorphism effects.</p>
-                <div class="portfolio-buttons">
-                    <a href="https://anshprasad668-arch.github.io/ansh-orbit/" class="project-btn" target="_blank" rel="noopener">Live Demo</a>
-                    
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <small>Phone / WhatsApp</small>
+                  <span>+91 7982466366</span>
                 </div>
+              </div>
+              <button type="button" class="mini-btn" data-copy="+91 7982466366">Copy</button>
             </div>
-        </div>
 
-        <div class="portfolio-card">
-            <img src="Screenshot 2026-07-25 145143.png" alt="Portfolio">
-            <div class="portfolio-overlay">
-                <h3>Portfolio</h3>
-                <p>Fast customer interaction.</p>
-                <div class="portfolio-buttons">
-                    <span class="project-btn">Demo only</span>
-                    
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>Location</small>
+                  <span>India · Working with clients worldwide</span>
                 </div>
+              </div>
+              <a class="mini-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfKzFpFj_bSSVUwFM4xOYINXNnNvgMiUh8vZ_Mq1gtdhADGGg/viewform?usp=publish-editor" target="_blank" rel="noopener">Hire Form</a>
             </div>
+          </div>
+
+          <div class="socials-row">
+            <a href="https://github.com/anshprasad668-arch" target="_blank" rel="noopener" class="social-pill"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://in.linkedin.com/in/ansh-prasad-9a5508425" target="_blank" rel="noopener" class="social-pill"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://www.instagram.com/apwebdesigner_official/" target="_blank" rel="noopener" class="social-pill"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://wa.me/917982466366" target="_blank" rel="noopener" class="social-pill"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
         </div>
 
+        <form class="contact-form" id="contactForm" action="https://formsubmit.co/apwebdesigner271@gmail.com" method="POST" data-reveal style="--delay: 100ms">
+          <input type="hidden" name="_subject" value="New Project Inquiry — AP Web Designer">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+
+          <div class="field">
+            <label for="fName">Full Name</label>
+            <input id="fName" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="fEmail">Email Address</label>
+            <input id="fEmail" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="fProject">Project Type</label>
+            <select id="fProject" name="project" required>
+              <option value="">Select type</option>
+              <option>Landing / Portfolio</option>
+              <option>Business Website</option>
+              <option>Online Store / Catalog</option>
+              <option>AI / Study Web App</option>
+              <option>Redesign &amp; SEO</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fBudget">Estimated Budget</label>
+            <select id="fBudget" name="budget">
+              <option>Not sure yet</option>
+              <option>Under ₹5,000</option>
+              <option>₹5,000 to ₹15,000</option>
+              <option>Above ₹15,000</option>
+            </select>
+          </div>
+          <div class="field is-full">
+            <label for="fMessage">Project Details</label>
+            <textarea id="fMessage" name="message" placeholder="Share your idea, pages needed, language (English / Hindi), or any reference site..." required></textarea>
+          </div>
+          <div class="form-foot">
+            <small>Sent directly to apwebdesigner271@gmail.com</small>
+            <button type="submit" class="btn btn-gold">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-link">
+            <img src="assets/ap-circle.webp" alt="AP Web Designer Logo" class="brand-logo" width="38" height="38">
+            <span class="brand-text">
+              <span class="brand-name">AP Web Designer</span>
+              <span class="brand-sub">by Ansh Prasad</span>
+            </span>
+          </a>
+          <p>Web Design, AI &amp; Technology — crafted by 14-year-old Class 9 founder Ansh Prasad in India.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <a href="#home">Home</a>
+          <a href="#work">Selected Work</a>
+          <a href="#services">Services</a>
+          <a href="#estimator">Estimate Tool</a>
+          <a href="about.html">About Ansh Prasad</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <a href="#services">UI/UX Design</a>
+          <a href="#services">Web Development</a>
+          <a href="#services">AI Web Tools</a>
+          <a href="#services">Redesign &amp; SEO</a>
+          <a href="https://github.com/anshprasad668-arch/ap-web-designer/raw/refs/heads/main/ap%20web%20designer%20v1.2.apk" download>Android App v1.2</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Direct</h3>
+          <a href="tel:+917982466366">+91 7982466366</a>
+          <a href="mailto:apwebdesigner271@gmail.com">apwebdesigner271@gmail.com</a>
+          <a href="https://wa.me/917982466366" target="_blank" rel="noopener">WhatsApp Chat</a>
+          <p>India (IST · UTC+5:30)</p>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">AP WEB DESIGNER</div>
+
+      <div class="footer-bottom">
+        <span>© 2027 Ansh Prasad · AP Web Designer. All Rights Reserved.</span>
+        <span>Built with HTML, CSS &amp; JavaScript · Optimised for Speed &amp; SEO</span>
+      </div>
     </div>
+  </footer>
 
-</section>
+  <!-- Floating Quick Controls -->
+  <div class="float-dock">
+    <button type="button" class="float-btn float-top" id="topBtn" aria-label="Scroll back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/917982466366" class="float-btn float-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
 
-<!-- ================= TESTIMONIALS ================= -->
-<section id="testimonials" class="testimonials">
-
-    <div class="section-heading">
-        <span>TESTIMONIALS</span>
-        <h2>Testimonial Preview</h2>
-        <p>These are demo samples, not real client reviews.</p>
+  <!-- Case Study Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-media">
+        <img id="modalImg" src="assets/prince-pharma.webp" alt="">
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta" id="modalMeta"></div>
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalDesc"></p>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <div class="modal-tags" id="modalTags"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a id="modalCta" href="#" target="_blank" rel="noopener" class="btn btn-gold">Open Live Project</a>
+          <button type="button" id="modalCloseBtn" class="btn btn-outline">Close</button>
+        </div>
+      </div>
     </div>
+  </div>
 
-    <div class="testimonial-grid">
-
-        <div class="testimonial-card"><em class="demo">Demo sample</em>
-            <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
-            <p>"Excellent work! My website is fast, modern and looks amazing."</p>
-            <div class="client">
-                <img src="IMG_20260721_150052 (1).jpg" alt="client">
-                <div><h4>Ansh Prasad</h4><span>Business Owner</span></div>
-            </div>
-        </div>
-
-        <div class="testimonial-card"><em class="demo">Demo sample</em>
-            <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
-            <p>"Professional communication and a beautiful design. Highly recommended."</p>
-            <div class="client">
-                <img src="OIP.jpg" alt="Client">
-                <div><h4>Sarah Wilson</h4><span>Startup Founder</span></div>
-            </div>
-        </div>
-
-        <div class="testimonial-card"><em class="demo">Demo sample</em>
-            <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
-            <p>"Responsive, SEO-ready and exactly what I needed for my business."</p>
-            <div class="client">
-                <img src="client 2.jpg" alt="Client">
-                <div><h4>David Lee</h4><span>Entrepreneur</span></div>
-            </div>
-        </div>
-
+  <!-- Command Palette (⌘K) -->
+  <div class="modal" id="cmdModal" role="dialog" aria-modal="true" aria-label="Quick command palette" aria-hidden="true">
+    <div class="modal-box cmd-box">
+      <div class="cmd-input-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="cmdInput" placeholder="Jump to section, open project, or run action..." autocomplete="off">
+        <button type="button" class="mini-btn" id="cmdClose">ESC</button>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
     </div>
+  </div>
 
-</section>
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<!-- ================= CONTACT ================= -->
-<section id="contact" class="contact">
-
-    <div class="section-heading">
-        <span>CONTACT</span>
-        <h2>Let's Build Your Dream Website</h2>
-    </div>
-
-    <div class="contact-wrapper">
-
-        <div class="contact-info">
-            <h3>Get In Touch</h3>
-            <p><i class="fa-solid fa-phone"></i> +91 7982466366</p>
-            <p><i class="fa-solid fa-envelope"></i> apwebdesigner271@gmail.com</p>
-            <p><i class="fa-solid fa-location-dot"></i> India</p>
-
-            <div class="socials">
-                <a href="https://github.com/anshprasad668-arch" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-                <a href="https://in.linkedin.com/in/ansh-prasad-9a5508425" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-                <a href="https://www.instagram.com/apwebdesigner_official/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
-                <a href="https://wa.me/917982466366" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
-            </div>
-        </div>
-
-        <form class="contact-form" action="https://formsubmit.co/apwebdesigner271@gmail.com" method="POST"><input name="name" placeholder="Full Name" aria-label="Name" required><input name="email" type="email" placeholder="Email Address" aria-label="Email" required><select name="project" aria-label="Project type" required><option value="">Project type</option><option>Business website</option><option>Portfolio</option><option>Online store</option><option>Other</option></select><select name="budget" aria-label="Budget range"><option>Budget: not sure</option><option>Under ₹5,000</option><option>₹5,000 to ₹15,000</option><option>Above ₹15,000</option></select><textarea name="message" placeholder="Tell me about your project..." aria-label="Project description" required></textarea><button type="submit">Send Message</button></form>
-
-    </div>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-
-    <div class="footer-container">
-
-        <div class="footer-about">
-            <div class="footer-logo">
-    <img src="APP icon.png" alt="AP Web Designer Logo">
-</div>
-
-            <h2>AP Web Designer</h2>
-            <p>Modern, responsive and SEO-friendly websites built to help your business grow online.</p>
-            <div class="socials">
-                <a href="https://github.com/anshprasad668-arch" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-                <a href="https://in.linkedin.com/in/ansh-prasad-9a5508425" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-                <a href="https://www.instagram.com/apwebdesigner_official/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
-                <a href="https://wa.me/917982466366" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
-            </div>
-        </div>
-
-        <div class="footer-links">
-            <h3>Quick Links</h3>
-            <a href="#home">Home</a>
-            <a href="about.html">About Me</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="footer-services">
-            <h3>Services</h3>
-            <p>Website Development</p>
-            <p>Responsive Design</p>
-            <p>SEO Optimisation</p>
-            <p>UI / UX Design</p>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Contact</h3>
-            <p><i class="fa-solid fa-phone"></i> +91 7982466366</p>
-            <p><i class="fa-solid fa-envelope"></i> apwebdesigner271@gmail.com</p>
-            <p><i class="fa-solid fa-location-dot"></i> India</p>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        © 2026 Ansh Prasad. All Rights Reserved.
-    </div>
-
-</footer>
-
-<!-- Floating WhatsApp -->
-<a href="https://wa.me/917982466366" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-</a>
-
-<!-- Floating App Download Button -->
-<a href="https://github.com/anshprasad668-arch/ap-web-designer/raw/refs/heads/main/ap%20web%20designer%20v1.2.apk"
-   class="floating-app-download" download aria-label="Download AP Web Designer App">
-    <span class="download-icon">📱</span>
-    <span>Download App</span>
-</a>
-
-<!-- Back To Top -->
-<button id="topBtn" aria-label="Back to top">
-    <i class="fa-solid fa-arrow-up"></i>
-</button>
-
-<script src="script.js"></script>
-
-<div id="codes" aria-hidden="true"></div><div id="bar"></div><script src="extra.js?v=6"></script></body></html>
+  <script src="script.js?v=10" defer></script>
+</body>
+</html>

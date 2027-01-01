@@ -1,1 +1,28 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://anshprasad668-arch.github.io/ap-web-designer/</loc></url><url><loc>https://anshprasad668-arch.github.io/ap-web-designer/about.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://anshprasad668-arch.github.io/ap-web-designer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://anshprasad668-arch.github.io/ap-web-designer/assets/og-preview.jpg</image:loc>
+      <image:title>AP Web Designer by Ansh Prasad</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anshprasad668-arch.github.io/ap-web-designer/ansh-prasad-founder.jpg</image:loc>
+      <image:title>Ansh Prasad, Founder of AP Web Designer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://anshprasad668-arch.github.io/ap-web-designer/about.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://anshprasad668-arch.github.io/ap-web-designer/ansh-prasad-founder.jpg</image:loc>
+      <image:title>Ansh Prasad — Class 9 Student &amp; Founder of AP Web Designer</image:title>
+    </image:image>
+  </url>
+</urlset>
